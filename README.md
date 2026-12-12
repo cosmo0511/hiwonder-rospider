@@ -1,5 +1,10 @@
 # Hiwonder RosPider — 보행 중 뎁스 카메라 + IMU 센서 융합
 
+> **실물 로봇 다룰 때 주의:** 토크를 켠 채로 세워 두면 서보가 과열돼 탑니다(실제로 탐).
+> 작업 중에는 Jetson 에서 `cd ~/deploy && python3 unload.py --watch` 로 온도를 계속 보고,
+> 안 쓸 때는 토크를 풀고 거치해 두세요. 자세한 것은
+> [tasks/obstacle_rl/real/README.md](tasks/obstacle_rl/real/README.md#서보-과열-주의-모터-소손-2026-12).
+
 NVIDIA Isaac Sim 에서 6족 보행 로봇 **Hiwonder RosPider** 의 뎁스 카메라와 IMU 를
 융합해, **걸어가면서 전방이 안전한지 판단**합니다.
 
